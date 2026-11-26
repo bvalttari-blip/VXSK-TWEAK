@@ -145,7 +145,7 @@ class VXSK(QMainWindow):
         sl.setSpacing(7)
 
         logo = QLabel()
-        pix = QPixmap(str(ROOT / "assets" / "vxsk_logo.png"))
+        pix = QPixmap(str(ROOT / "vxsk_logo.png"))
         if not pix.isNull():
             logo.setPixmap(pix.scaled(190, 88, Qt.KeepAspectRatio, Qt.SmoothTransformation))
         logo.setAlignment(Qt.AlignCenter)
@@ -277,7 +277,7 @@ class VXSK(QMainWindow):
         hl.addLayout(left, 3)
 
         logo = QLabel()
-        pix = QPixmap(str(ROOT / "assets" / "vxsk_logo.png"))
+        pix = QPixmap(str(ROOT / "vxsk_logo.png"))
         if not pix.isNull():
             logo.setPixmap(pix.scaled(290, 150, Qt.KeepAspectRatio, Qt.SmoothTransformation))
         logo.setAlignment(Qt.AlignCenter)
